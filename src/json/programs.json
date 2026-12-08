@@ -437,18 +437,21 @@
         "Weight": 4.04,
         "IsDownloaded": false
     },
-    "1С:Предприятие 8.3, учебная версия": {
+    "1С:Предприятие": {
         "Icon": "https://decast.com/local/templates/decast/components/bitrix/news.detail/iwannbiot/images/1c.webp",
         "URLs": {
-            "Основной": [
+            "Учебная версия": [
                 "https://online.1c.ru/catalog/programs/program/28765768/"
+            ],
+            "Версия для разработчиков": [
+                "https://developer.1c.ru/applications/Console/welcome"
             ]
         },
         "ModsURLs": [],
         "Categories": [
             "Инструменты программирования и моделирования"
         ],
-        "Description": "Учебная версия платформы 1С для освоения автоматизации бизнеса и разработки решений.",
+        "Description": "Платформа 1С для освоения автоматизации бизнеса и разработки решений.",
         "Weight": 0.52,
         "IsDownloaded": false
     },
