@@ -896,6 +896,21 @@
         "Weight": 0.02,
         "IsDownloaded": false
     },
+    "TailRemote": {
+        "Icon": "https://raw.githubusercontent.com/LewisOrton/tailremote/refs/heads/main/docs/assets/logo.png",
+        "URLs": {
+            "Основной": [
+                "https://tailremote.com/"
+            ]
+        },
+        "ModsURLs": [],
+        "Categories": [
+            "Системные утилиты и виртуализация"
+        ],
+        "Description": "Легковесное приложение с открытым исходным кодом для удалённого управления компьютером.",
+        "Weight": 0.01,
+        "IsDownloaded": false
+    },
     "Rufus": {
         "Icon": "https://rufus.ie/pics/rufus-512.png",
         "URLs": {
