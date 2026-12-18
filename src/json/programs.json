@@ -377,7 +377,7 @@
         "IsDownloaded": false
     },
     "Visual Studio Codium": {
-        "Icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/VSCodium.svg/250px-VSCodium.svg.png",
+        "Icon": "https://avatars.githubusercontent.com/u/40338071",
         "URLs": {
             "Основной": [
                 "https://vscodium.com/#install"
@@ -404,6 +404,36 @@
         ],
         "Description": "Полноценная IDE для разработки на .NET, C++, C# и других языках.",
         "Weight": 3.24,
+        "IsDownloaded": false
+    },
+    "OpenIDEA": {
+        "Icon": "https://raw.githubusercontent.com/l0ng-ai/openidea/refs/heads/main/src-tauri/icons/icon.png",
+        "URLs": {
+            "Основной": [
+                "https://openidea.sh/en/"
+            ]
+        },
+        "ModsURLs": [],
+        "Categories": [
+            "Инструменты программирования и моделирования"
+        ],
+        "Description": "Полноценная IDE с открытым исходным кодом. IntelliJ IDEA, переписанный на Rust.",
+        "Weight": 0.08,
+        "IsDownloaded": false
+    },
+    "Zed": {
+        "Icon": "https://raw.githubusercontent.com/zed-industries/zed/refs/heads/main/crates/zed/resources/app-icon.png",
+        "URLs": {
+            "Основной": [
+                "https://zed.dev/download"
+            ]
+        },
+        "ModsURLs": [],
+        "Categories": [
+            "Инструменты программирования и моделирования"
+        ],
+        "Description": "Минимальная, высокопроизводительная, многопользовательская IDE.",
+        "Weight": 0.07,
         "IsDownloaded": false
     },
     "Microsoft SQL Server Management Studio": {
@@ -1150,7 +1180,7 @@
         "IsDownloaded": false
     },
     "Microsoft Activation Scripts": {
-        "Icon": "https://camo.githubusercontent.com/d010db59ee5f338bc18b852df982e73cac8b6aff17b9ddfb4867d57a820a8475/68747470733a2f2f6d61737367726176652e6465762f696d672f6c6f676f5f736d616c6c2e706e67",
+        "Icon": "https://avatars.githubusercontent.com/u/59795046",
         "URLs": {
             "Основной": [
                 "https://github.com/massgravel/Microsoft-Activation-Scripts"
@@ -1165,7 +1195,7 @@
         "IsDownloaded": false
     },
     "KeePassXC": {
-        "Icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/KeePassXC.svg/250px-KeePassXC.svg.png",
+        "Icon": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/refs/heads/develop/docs/images/kpxc_logo.png",
         "URLs": {
             "Основной": [
                 "https://keepassxc.org/download/#windows"
