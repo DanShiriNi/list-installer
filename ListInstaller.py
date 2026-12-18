@@ -8,6 +8,7 @@ import requests
 import threading
 import webbrowser
 from PIL import Image, ImageTk
+import platform
 
 
 class DropdownCheckbox(ttk.Frame):
@@ -211,11 +212,56 @@ class App(tk.Tk):
         os.makedirs("src/icons/", exist_ok=True)
         os.makedirs("src/json/", exist_ok=True)
 
+    def get_platform_string(self):
+        """Получаем название ОС"""
+        system = platform.system().lower()
+        machine = platform.machine().lower()
+        sys_platform = sys.platform.lower()
+
+        # Проверка на Android (Важно проверить до Linux, так как Android работает на ядре Linux)
+        if sys_platform == 'android' or os.environ.get('ANDROID_ROOT'):
+            return "android"
+
+        # Проверка на iOS
+        if system == 'ios' or sys_platform == 'iphoneos':
+            return "ios"
+
+        is_x86_64 = machine in ('x86_64', 'amd64')
+        is_arm64 = machine in ('arm64', 'aarch64')
+
+        # Проверка на Windows
+        if system == 'windows':
+            if is_x86_64:
+                return "windows_x86_64"
+            elif is_arm64:
+                return "windows_arm_64"
+
+        # Проверка на Linux
+        if system == 'linux':
+            if is_x86_64:
+                return "linux_x86_64"
+            elif is_arm64:
+                return "linux_arm_64"
+
+        # Проверка на macOS (в Python macOS определяется как 'Darwin')
+        if system == 'darwin':
+            if is_x86_64:
+                return "macos_x86_64"
+            elif is_arm64:
+                return "macos_arm_64"
+
+        # Если система или архитектура не распознаны
+        return None
+
     def load_json(self):
         """Загружает список программ из локального или удалённого JSON-файла."""
         try:
             if not os.path.exists(self.json_name):
-                url = 'https://raw.githubusercontent.com/DanShiriNi/list-installer/main/src/json/programs.json'
+                os_json_path = self.get_platform_string()
+                if not os_json_path:
+                    raise Exception("Для текущей операционной системы не был собран список программ.")
+
+                url = f'https://raw.githubusercontent.com/DanShiriNi/list-installer/main/src/json/{os_json_path}_programs.json'
                 headers = {
                     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
                     'Accept': 'image/webp,image/apng,image/*,*/*;q=0.8',

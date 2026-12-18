@@ -2,5 +2,6 @@
 /venv/
 /desktop.ini
 src/icons/
+/src/json/programs.json
 /useful/
 /src/json/programs.json.backup
