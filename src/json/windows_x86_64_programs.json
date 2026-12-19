@@ -76,21 +76,6 @@
         "Weight": 0.12,
         "IsDownloaded": false
     },
-    "Singbox Launcher": {
-        "Icon": "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/refs/heads/main/assets/app.png",
-        "URLs": {
-            "Основной": [
-                "https://github.com/Leadaxe/singbox-launcher/releases/latest"
-            ]
-        },
-        "ModsURLs": [],
-        "Categories": [
-            "VPN"
-        ],
-        "Description": "VPN-клиент / Ядро VPN-клиента. Работает даже на старых компьютерах. Минус: неудобный интерфейс.",
-        "Weight": 0.02,
-        "IsDownloaded": false
-    },
     "Zapret": {
         "Icon": "https://images.steamusercontent.com/ugc/14005570200838415997/48C17C61A4690AB853B3114A9D900CEF0BAF6FD3/?imw=128&imh=128",
         "URLs": {
@@ -365,7 +350,7 @@
         "Icon": "https://images.icon-icons.com/2107/PNG/512/file_type_vscode_icon_130084.png",
         "URLs": {
             "Основной": [
-                "https://code.visualstudio.com/"
+                "https://code.visualstudio.com/download"
             ]
         },
         "ModsURLs": [],
@@ -693,7 +678,7 @@
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Audacity.svg/250px-Audacity.svg.png",
         "URLs": {
             "Основной": [
-                "https://www.audacityteam.org/download/"
+                "https://www.audacityteam.org/download/windows/"
             ]
         },
         "ModsURLs": [],
@@ -708,7 +693,7 @@
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Capcut1.png/120px-Capcut1.png",
         "URLs": {
             "Основной": [
-                "https://www.capcut.com/activity/download_pc"
+                "https://www.capcut.com/"
             ]
         },
         "ModsURLs": [],
@@ -898,9 +883,6 @@
         "URLs": {
             "Через Microsoft Store": [
                 "https://www.microsoft.com/store/apps/9PC9MFX9QCXS"
-            ],
-            "Через GitHub (у кого не работает Microsoft Store)": [
-                "https://github.com/kbinani/je2be-desktop/releases/latest"
             ]
         },
         "ModsURLs": [],
