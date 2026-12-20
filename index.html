@@ -447,7 +447,52 @@
 </div>
 
 <script>
-const PROGRAMS_JSON_URL = 'https://raw.githubusercontent.com/DanShiriNi/list-installer/main/src/json/programs.json';
+const PROGRAMS_JSON_BASE_URL = 'https://raw.githubusercontent.com/DanShiriNi/list-installer/main/src/json';
+
+async function detectPlatform() {
+    const ua = navigator.userAgent || '';
+    const platformHint = (navigator.userAgentData?.platform || navigator.platform || '').toLowerCase();
+    let architectureHint = navigator.platform || '';
+
+    if (navigator.userAgentData?.getHighEntropyValues) {
+        try {
+            const hints = await navigator.userAgentData.getHighEntropyValues(['architecture', 'platform']);
+            architectureHint = hints.architecture || architectureHint;
+            if (hints.platform) architectureHint = `${hints.platform} ${architectureHint}`;
+        } catch (e) {}
+    }
+
+    const hint = `${platformHint} ${architectureHint} ${ua}`.toLowerCase();
+    const isAndroid = /android/.test(ua);
+    const isIOS = /iphone|ipad|ipod/.test(ua) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+    if (isAndroid) return 'android';
+    if (isIOS) return 'ios';
+
+    const architecture = /arm64|aarch64|\barm\b/.test(hint) ? 'arm_64'
+        : (/(?:x86_64|x64|amd64|\bx86\b)/.test(hint) ? 'x86_64' : null);
+
+    if (/windows|win32|win64/.test(hint)) {
+        if (architecture === 'arm_64') return 'windows_arm_64';
+        return 'windows_x86_64';
+    }
+    if (/linux/.test(hint) || /linux/.test(ua)) {
+        if (architecture === 'arm_64') return 'linux_arm_64';
+        return 'linux_x86_64';
+    }
+    if (/macintosh|mac os|macintel/.test(hint)) {
+        if (architecture === 'arm_64') return 'macos_arm_64';
+        return 'macos_x86_64';
+    }
+
+    return null;
+}
+
+function getProgramsJsonUrl(platform) {
+    const fileName = platform ? `${platform}_programs.json` : 'programs.json';
+    return `${PROGRAMS_JSON_BASE_URL}/${fileName}`;
+}
 
 /* ============================================================
    Старая встроенная копия каталога (не используется при запуске)
@@ -882,7 +927,7 @@ const INITIAL_PROGRAMS = {
 }
 };
 
-const STORAGE_KEY = 'list-installer-progress-v2';
+let STORAGE_KEY = 'list-installer-progress-v2';
 
 let programs = {};
 let undownloadedList = [];
@@ -909,9 +954,14 @@ function saveProgress() {
 
 /* ---------- Инициализация ---------- */
 async function init() {
-    const response = await fetch(PROGRAMS_JSON_URL);
+    const platform = await detectPlatform();
+    document.documentElement.dataset.platform = platform || 'unknown';
+    console.info('Обнаруженная платформа:', platform || 'неизвестна');
+    STORAGE_KEY = `list-installer-progress-v2-${platform || 'unknown'}`;
+    const programsJsonUrl = getProgramsJsonUrl(platform);
+    const response = await fetch(programsJsonUrl);
     if (!response.ok) {
-        throw new Error(`Не удалось загрузить каталог программ (HTTP ${response.status})`);
+        throw new Error(`Не удалось загрузить каталог ${platform || 'неизвестной платформы'} (HTTP ${response.status})`);
     }
 
     const loadedPrograms = await response.json();
