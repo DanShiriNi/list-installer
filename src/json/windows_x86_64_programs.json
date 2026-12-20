@@ -160,11 +160,8 @@
             "С проверкой на наличие купленной лицензии": [
                 "https://www.microsoft.com/ru-ru/microsoft-365/get-office-and-microsoft-365-oem-download-page"
             ],
-            "Образ без лицензии": [
-                "https://officecdn.microsoft.com/db/492350F6-3A01-4F97-B9C0-C7C6DDF67D60/media/ru-RU/ProPlus2019Retail.img"
-            ],
-            "Торрент (йо-хо-хоу)": [
-                "https://rutracker.org/forum/viewtopic.php?t=6140745"
+            "Выборочный установщик без проверки лицензии": [
+                "https://github.com/MaximeriX/SimpleOfficeInstaller/releases/latest"
             ]
         },
         "ModsURLs": [],
@@ -172,7 +169,7 @@
             "Офисные пакеты"
         ],
         "Description": "Сборник офисных программ (создание и редактирование документов, презентаций, таблиц, базы данных и т.д.). Минус: платный и слишком дорогой.",
-        "Weight": 7.04,
+        "Weight": 3.82,
         "IsDownloaded": false
     },
     "WPS Office": {
