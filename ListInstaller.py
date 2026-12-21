@@ -281,6 +281,8 @@ class App(tk.Tk):
                     f.write(response.text)
             with open(self.json_name, "r", encoding='utf-8') as f:
                 self.start_programs = json.load(f)
+                for program in self.start_programs.values():
+                    program.setdefault("IsDownloaded", False)
                 self.categories = list({category for item in self.start_programs.values() for category in item["Categories"]})
                 self.programs = copy.deepcopy(self.start_programs)
         except Exception as e:

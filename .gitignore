@@ -5,3 +5,4 @@ src/icons/
 /src/json/programs.json
 /useful/
 /src/json/programs.json.backup
+__pycache__/

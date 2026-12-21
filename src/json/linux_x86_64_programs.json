@@ -11,8 +11,7 @@
             "Архиваторы"
         ],
         "Description": "Самый популярный архиватор в мире. Минус: при запуске выводит рекламу оплаты лицензии.",
-        "Weight": 0.01,
-        "IsDownloaded": false
+        "Weight": 0.01
     },
     "7-zip": {
         "Icon": "https://raw.githubusercontent.com/RipplePiam/7zip-Theme/refs/heads/main/SFX%20Icon/SFX%20Icon.ico",
@@ -26,8 +25,7 @@
             "Архиваторы"
         ],
         "Description": "Второй самый полулярный архиватор в мире. Минус: устаревший дизайн.",
-        "Weight": 0.01,
-        "IsDownloaded": false
+        "Weight": 0.01
     },
     "Happ": {
         "Icon": "https://avatars.githubusercontent.com/u/195639782?s=200&v=4",
@@ -43,8 +41,7 @@
             "VPN"
         ],
         "Description": "Самый популярный VPN-клиент.",
-        "Weight": 0.12,
-        "IsDownloaded": false
+        "Weight": 0.12
     },
     "INCY": {
         "Icon": "https://incy.cc/apple-touch-icon.png",
@@ -58,8 +55,7 @@
             "VPN"
         ],
         "Description": "VPN-клиент, который даже лучше, чем «Happ» (обновления ядра прилетают быстрее)",
-        "Weight": 0.12,
-        "IsDownloaded": false
+        "Weight": 0.12
     },
     "Zapret": {
         "Icon": "https://images.steamusercontent.com/ugc/14005570200838415997/48C17C61A4690AB853B3114A9D900CEF0BAF6FD3/?imw=128&imh=128",
@@ -75,8 +71,7 @@
             "VPN"
         ],
         "Description": "Инструмент, улучшающий проходимость сети, чтобы открывались Discord, YouTube и подобные сайты.",
-        "Weight": 0.01,
-        "IsDownloaded": false
+        "Weight": 0.01
     },
     "qBittorrent": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/New_qBittorrent_Logo.svg/1280px-New_qBittorrent_Logo.svg.png",
@@ -90,8 +85,7 @@
             "Торрент-клиенты"
         ],
         "Description": "Торрент-клиент с открытым исходным кодом.",
-        "Weight": 0.05,
-        "IsDownloaded": false
+        "Weight": 0.05
     },
     "WPS Office": {
         "Icon": "https://i2.wp.com/is2-ssl.mzstatic.com/image/thumb/Purple122/v4/7b/fd/25/7bfd25cc-017e-04f1-c359-df2e44771625/wpsoffice.png/1200x630bb.png",
@@ -105,8 +99,7 @@
             "Офисные пакеты"
         ],
         "Description": "Сборник офисных программ (создание и редактирование документов, презентаций, таблиц, и .pdf-файлов). Плюс: бесплатный. Минусы: есть подписки, не открыт исходный код.",
-        "Weight": 1.7,
-        "IsDownloaded": false
+        "Weight": 1.7
     },
     "Only Office": {
         "Icon": "https://images.icon-icons.com/3053/PNG/512/onlyoffice_macos_bigsur_icon_189875.png",
@@ -120,8 +113,7 @@
             "Офисные пакеты"
         ],
         "Description": "Сборник офисных программ (создание и редактирование документов, презентаций, таблиц, и .pdf-файлов). Плюсы: бесплатный, открытый исходный код. Минус: пока не исправлен баг с fronted-частью после начала редактирования.",
-        "Weight": 0.58,
-        "IsDownloaded": false
+        "Weight": 0.58
     },
     "ArtCraft Launcher": {
         "Icon": "https://raw.githubusercontent.com/storytold/craft-launcher/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.artcraft-launcher.png",
@@ -140,8 +132,7 @@
             "Моделирование"
         ],
         "Description": "Сборник программ (создание и редактирование документов, презентаций, таблиц, .pdf-файлов, видео, фото, 3D-моделей, векторных изображений и т.п.). Плюсы: бесплатный, открытый исходный код. Минусы: создаётся с помощью ИИ, большинство функций ещё не реализованы в программах, баги.",
-        "Weight": 0.01,
-        "IsDownloaded": false
+        "Weight": 0.01
     },
     "Mozilla FireFox": {
         "Icon": "https://images.icon-icons.com/2552/PNG/512/firefox_browser_logo_icon_152991.png",
@@ -155,8 +146,7 @@
             "Браузеры"
         ],
         "Description": "Один из самых популярных браузеров с открытым исходным кодом и поддержкой кастомизации.",
-        "Weight": 0.7,
-        "IsDownloaded": false
+        "Weight": 0.7
     },
     "Google Chrome": {
         "Icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/250px-Google_Chrome_icon_%28February_2022%29.svg.png",
@@ -170,8 +160,7 @@
             "Браузеры"
         ],
         "Description": "Самый популярный браузер на базе Chromium с широким набором расширений. Минус: закрытый исходный код и слежка за пользователями.",
-        "Weight": 0.48,
-        "IsDownloaded": false
+        "Weight": 0.48
     },
     "Yandex Browser": {
         "Icon": "https://avatars.mds.yandex.net/get-lpc/1635340/39c5721c-c160-4260-abba-ec2ebb7abf7c/orig",
@@ -185,8 +174,7 @@
             "Браузеры"
         ],
         "Description": "Браузер с интеграцией сервисов Яндекса и удобными встроенными функциями. Минус: закрытый исходный код и слежка за пользователями.",
-        "Weight": 0.7,
-        "IsDownloaded": false
+        "Weight": 0.7
     },
     "Brave Private Browser": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/archive/1/1e/20200204084524%21Brave_icon_app.png",
@@ -200,8 +188,7 @@
             "Браузеры"
         ],
         "Description": "Браузер с блокировкой рекламы и встроенной защитой приватности. Минус: некоторых функций нет в бесплатной версии.",
-        "Weight": 0.15,
-        "IsDownloaded": false
+        "Weight": 0.15
     },
     "Python 3.11": {
         "Icon": "https://images.icon-icons.com/2699/PNG/512/python_logo_icon_168886.png",
@@ -215,8 +202,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Один из самых популярных языков программирования. В основном используется для создания API и ИИ, анализа данных и автоматизации задач. Минус: некомпилируемый.",
-        "Weight": 0.03,
-        "IsDownloaded": false
+        "Weight": 0.03
     },
     "Java": {
         "Icon": "https://images.icon-icons.com/2108/PNG/512/java_icon_130901.png",
@@ -231,8 +217,7 @@
             "Драйверы и зависимости"
         ],
         "Description": "Среда выполнения и платформа для приложений, игр и инструментов на Java. (я её сюда из-за Minecraft добавил)",
-        "Weight": 0.07,
-        "IsDownloaded": false
+        "Weight": 0.07
     },
     "Open Java Development Kit": {
         "Icon": "https://dottech.org/wp-content/uploads/2016/06/jdk.png",
@@ -246,8 +231,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Бесплатная и открытая реализация Java Development Kit для компиляции, запуска и разработки Java-приложений.",
-        "Weight": 0.11,
-        "IsDownloaded": false
+        "Weight": 0.11
     },
     "Git": {
         "Icon": "https://images.icon-icons.com/2699/PNG/512/git_scm_logo_icon_170096.png",
@@ -261,8 +245,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Система контроля версий для совместной разработки и хранения истории проектов.",
-        "Weight": 0.07,
-        "IsDownloaded": false
+        "Weight": 0.07
     },
     "Visual Studio Code": {
         "Icon": "https://images.icon-icons.com/2107/PNG/512/file_type_vscode_icon_130084.png",
@@ -276,8 +259,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Лёгкий редактор кода с расширениями, отладкой и поддержкой множества языков. Минус: слежка за пользователями.",
-        "Weight": 0.18,
-        "IsDownloaded": false
+        "Weight": 0.18
     },
     "Visual Studio Codium": {
         "Icon": "https://avatars.githubusercontent.com/u/40338071",
@@ -291,8 +273,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Лёгкий редактор кода с расширениями, отладкой и поддержкой множества языков. Плюс: нет слежки за пользователями.",
-        "Weight": 0.17,
-        "IsDownloaded": false
+        "Weight": 0.17
     },
     "Visual Studio": {
         "Icon": "https://img.icons8.com/?size=512&id=y7WGoWNuIWac&format=png",
@@ -306,8 +287,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Полноценная IDE для разработки на .NET, C++, C# и других языках.",
-        "Weight": 3.24,
-        "IsDownloaded": false
+        "Weight": 3.24
     },
     "OpenIDEA": {
         "Icon": "https://raw.githubusercontent.com/l0ng-ai/openidea/refs/heads/main/src-tauri/icons/icon.png",
@@ -321,8 +301,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Полноценная IDE с открытым исходным кодом. IntelliJ IDEA, переписанный на Rust.",
-        "Weight": 0.08,
-        "IsDownloaded": false
+        "Weight": 0.08
     },
     "Zed": {
         "Icon": "https://raw.githubusercontent.com/zed-industries/zed/refs/heads/main/crates/zed/resources/app-icon.png",
@@ -336,8 +315,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Минимальная, высокопроизводительная, многопользовательская IDE.",
-        "Weight": 0.07,
-        "IsDownloaded": false
+        "Weight": 0.07
     },
     "Microsoft SQL Server Management Studio": {
         "Icon": "https://upload.wikimedia.org/wikipedia/en/b/bc/MSSQL_SSMS_21_icon.png",
@@ -352,8 +330,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Среда управления базами данных Microsoft SQL Server.",
-        "Weight": 4.04,
-        "IsDownloaded": false
+        "Weight": 4.04
     },
     "1С:Предприятие": {
         "Icon": "https://decast.com/local/templates/decast/components/bitrix/news.detail/iwannbiot/images/1c.webp",
@@ -370,8 +347,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Платформа 1С для освоения автоматизации бизнеса и разработки решений.",
-        "Weight": 0.52,
-        "IsDownloaded": false
+        "Weight": 0.52
     },
     "Unity": {
         "Icon": "https://paragonintel.com/wp-content/uploads/2024/09/Unity-Software.png",
@@ -385,8 +361,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Движок для создания игр и поддержкой 2D/3D. Минус: сложность освоения и требование мощного компьютера.",
-        "Weight": 0.09,
-        "IsDownloaded": false
+        "Weight": 0.09
     },
     "Godot Game Engine": {
         "Icon": "https://raw.githubusercontent.com/godotengine/godot/refs/heads/master/main/app_icon.png",
@@ -400,8 +375,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Движок для создания игр и поддержкой 2D/3D.",
-        "Weight": 0.09,
-        "IsDownloaded": false
+        "Weight": 0.09
     },
     "Docker": {
         "Icon": "https://cdn-icons-png.flaticon.com/512/15466/15466088.png",
@@ -416,8 +390,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Платформа для контейнеризации приложений и запуска их в изолированных средах.",
-        "Weight": 0.62,
-        "IsDownloaded": false
+        "Weight": 0.62
     },
     "FFmpeg": {
         "Icon": "https://img.icons8.com/?size=512&id=32418&format=png",
@@ -431,8 +404,7 @@
             "Мультимедиа"
         ],
         "Description": "Набор кодеков для конвертации, упаковки и обработки видео и аудио.",
-        "Weight": 0.23,
-        "IsDownloaded": false
+        "Weight": 0.23
     },
     "GIMP": {
         "Icon": "https://www.gimp.org/images/frontpage/wilber-big.png",
@@ -448,8 +420,7 @@
             "Графические редакторы"
         ],
         "Description": "Бесплатный редактор изображений с открытым исходным кодом.",
-        "Weight": 0.18,
-        "IsDownloaded": false
+        "Weight": 0.18
     },
     "Draw.io": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Diagrams.net_Logo.svg/250px-Diagrams.net_Logo.svg.png",
@@ -463,8 +434,7 @@
             "Графические редакторы"
         ],
         "Description": "Инструмент для создания диаграмм, схем и блок-схем.",
-        "Weight": 0.11,
-        "IsDownloaded": false
+        "Weight": 0.11
     },
     "StykAnimate": {
         "Icon": "https://raw.githubusercontent.com/filippocalippo/StykAnimate-App/refs/heads/main/web/icons/icon-512.png",
@@ -478,8 +448,7 @@
             "Графические редакторы"
         ],
         "Description": "Простой инструмент для создания 2D-анимаций.",
-        "Weight": 0.13,
-        "IsDownloaded": false
+        "Weight": 0.13
     },
     "Blender": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/1280px-Blender_logo_no_text.svg.png",
@@ -493,8 +462,7 @@
             "Инструменты программирования и моделирования"
         ],
         "Description": "Профессиональный пакет для 3D-моделирования, анимации и рендера.",
-        "Weight": 0.34,
-        "IsDownloaded": false
+        "Weight": 0.34
     },
     "Obsidian": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/2023_Obsidian_logo.svg/960px-2023_Obsidian_logo.svg.png",
@@ -509,8 +477,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Заметки и база знаний с локальными файлами, Markdown и связями между записями.",
-        "Weight": 0.31,
-        "IsDownloaded": false
+        "Weight": 0.31
     },
     "AIMP": {
         "Icon": "https://images.icon-icons.com/195/PNG/256/Aimp_23644.png",
@@ -524,8 +491,7 @@
             "Мультимедиа"
         ],
         "Description": "Аудиоплеер с открытым исходным кодом и поддержкой множества форматов и удобной организацией медиатеки.",
-        "Weight": 0.03,
-        "IsDownloaded": false
+        "Weight": 0.03
     },
     "VLC Media Player": {
         "Icon": "https://images.icon-icons.com/2699/PNG/512/videolan_vlc_logo_icon_168259.png",
@@ -539,8 +505,7 @@
             "Мультимедиа"
         ],
         "Description": "Универсальный медиаплеер для видео, аудио и потокового контента, даже радио можно послушать.",
-        "Weight": 0.05,
-        "IsDownloaded": false
+        "Weight": 0.05
     },
     "MPV Player": {
         "Icon": "https://raw.githubusercontent.com/mpv-player/mpv.io/master/source/images/mpv-logo-128.png",
@@ -557,8 +522,7 @@
             "Мультимедиа"
         ],
         "Description": "Лёгкий мультимедийный плеер с высокой производительностью и кастомизацией. Даже лучше, чем VLC Media Player. Минус: сложность настройки и отсутствие официального GUI.",
-        "Weight": 0.05,
-        "IsDownloaded": false
+        "Weight": 0.05
     },
     "Audacity": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Audacity.svg/250px-Audacity.svg.png",
@@ -572,8 +536,7 @@
             "Мультимедиа"
         ],
         "Description": "Бесплатный аудиоредактор для записи и обработки аудио. Минус: устаревший интерфейс и отсутствие некоторых функций.",
-        "Weight": 0.03,
-        "IsDownloaded": false
+        "Weight": 0.03
     },
     "DaVinci Resolve": {
         "Icon": "https://images.icon-icons.com/3053/PNG/512/davinci_resolve_macos_bigsur_icon_190261.png",
@@ -587,8 +550,7 @@
             "Мультимедиа"
         ],
         "Description": "Профессиональная программа для видеомонтажа. Минусы: сложность освоения и ограниченные возможности в бесплатной версии (например, продвинутый трекинг объектов).",
-        "Weight": 3.31,
-        "IsDownloaded": false
+        "Weight": 3.31
     },
     "Sounds Folder": {
         "Icon": "https://images.icon-icons.com/2313/PNG/512/folder_file_music_audio_sound_media_multimedia_icon_142000.png",
@@ -602,8 +564,7 @@
             "Мультимедиа"
         ],
         "Description": "Папка с подборкой мелодий и звуковых эффектов для использования в монтаже.",
-        "Weight": 0,
-        "IsDownloaded": false
+        "Weight": 0
     },
     "OBS": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/OBS_Studio_Logo.svg/960px-OBS_Studio_Logo.svg.png",
@@ -617,8 +578,7 @@
             "Мультимедиа"
         ],
         "Description": "Программа для записи экрана, трансляций и стриминга. Минусы: сложность в настройке и малая производительность на слабых ПК.",
-        "Weight": 0.15,
-        "IsDownloaded": false
+        "Weight": 0.15
     },
     "Steam": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Steam_icon_logo.svg/960px-Steam_icon_logo.svg.png",
@@ -632,8 +592,7 @@
             "Игры и игровые платформы"
         ],
         "Description": "Крупнейшая игровая платформа для покупки, запуска и организации игр.",
-        "Weight": 0.59,
-        "IsDownloaded": false
+        "Weight": 0.59
     },
     "Minecraft": {
         "Icon": "https://images.icon-icons.com/2699/PNG/512/minecraft_logo_icon_168974.png",
@@ -659,8 +618,7 @@
             "Игры и игровые платформы"
         ],
         "Description": "МАЙНКРААААААААФТ!",
-        "Weight": 0.67,
-        "IsDownloaded": false
+        "Weight": 0.67
     },
     "Porthole - Local Port Sharing": {
         "Icon": "https://images.steamusercontent.com/ugc/11207659337737696531/34B170A77EE1D9DFC0504987D231BAA2E8958104/?imw=128&imh=128",
@@ -674,8 +632,7 @@
             "Игры и игровые платформы"
         ],
         "Description": "Утилита для соединения друзей из Steam через локальную сеть, чтобы играть в игры по \"локальной\" сети (например, Майнкрафт).",
-        "Weight": 0.23,
-        "IsDownloaded": false
+        "Weight": 0.23
     },
     "LocalSend": {
         "Icon": "https://raw.githubusercontent.com/localsend/localsend/refs/heads/main/app/assets/img/logo-512.png",
@@ -689,8 +646,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Приложение для быстрого обмена файлами между устройствами в локальной сети.",
-        "Weight": 0.02,
-        "IsDownloaded": false
+        "Weight": 0.02
     },
     "TailRemote": {
         "Icon": "https://raw.githubusercontent.com/LewisOrton/tailremote/refs/heads/main/docs/assets/logo.png",
@@ -704,8 +660,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Легковесное приложение с открытым исходным кодом для удалённого управления компьютером.",
-        "Weight": 0.01,
-        "IsDownloaded": false
+        "Weight": 0.01
     },
     "Ventoy": {
         "Icon": "https://raw.githubusercontent.com/ventoy/Ventoy/refs/heads/master/ICON/logo_512.png",
@@ -719,8 +674,7 @@
             "Загрузка iso-образов"
         ],
         "Description": "Создатель мультизагрузочных USB-носителей с поддержкой нескольких ISO-образов.",
-        "Weight": 0.02,
-        "IsDownloaded": false
+        "Weight": 0.02
     },
     "rEFInd_GUI": {
         "Icon": "https://raw.githubusercontent.com/jlobue10/rEFInd_GUI/refs/heads/main/GUI/UEFI_icon.png",
@@ -734,8 +688,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Загрузочное меню и утилита управления для компьютеров, основанных на технологии UEFI (запуск одной из нескольких операционных систем на одном компьютере).",
-        "Weight": 0.05,
-        "IsDownloaded": false
+        "Weight": 0.05
     },
     "FSearch": {
         "Icon": "https://raw.githubusercontent.com/cboxdoerfer/fsearch/refs/heads/master/help/C/figures/FSearch.png",
@@ -749,8 +702,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Самый быстрый поиск файлов на устройстве с минимальным потреблением ресурсов.",
-        "Weight": 0.01,
-        "IsDownloaded": false
+        "Weight": 0.01
     },
     "Kudu": {
         "Icon": "https://raw.githubusercontent.com/AdventDevInc/kudu/main/logo.png",
@@ -765,8 +717,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Бесплатное средство для оптимизации системы (это бесплатный аналог «CCleaner»).",
-        "Weight": 0.12,
-        "IsDownloaded": false
+        "Weight": 0.12
     },
     "Linux Wallpaper Engine": {
         "Icon": "https://images.steamusercontent.com/ugc/1796366854781097705/0AA1BA3D337504B1E63BF1EBA301E6B84FAAFD60/",
@@ -781,8 +732,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Приложение для добавления живых обоев.",
-        "Weight": 1.68,
-        "IsDownloaded": false
+        "Weight": 1.68
     },
     "VirtualBox": {
         "Icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/VirtualBox_2024_Logo.svg/960px-VirtualBox_2024_Logo.svg.png",
@@ -796,8 +746,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Бесплатная программа для создания и запуска виртуальных машин.",
-        "Weight": 0.17,
-        "IsDownloaded": false
+        "Weight": 0.17
     },
     "KeePassXC": {
         "Icon": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/refs/heads/develop/docs/images/kpxc_logo.png",
@@ -811,8 +760,7 @@
             "Системные утилиты и виртуализация"
         ],
         "Description": "Менеджер паролей с безопасным хранением и локальным доступом к данным.",
-        "Weight": 0.04,
-        "IsDownloaded": false
+        "Weight": 0.04
     },
     "Telegram": {
         "Icon": "https://images.icon-icons.com/2429/PNG/512/telegram_logo_icon_147228.png",
@@ -826,8 +774,7 @@
             "Мессенджеры"
         ],
         "Description": "Клиент для мессенджера «Telegram».",
-        "Weight": 0.06,
-        "IsDownloaded": false
+        "Weight": 0.06
     },
     "Komet": {
         "Icon": "https://raw.githubusercontent.com/KometTeam/Komet/refs/heads/main/assets/komet.png",
@@ -841,7 +788,6 @@
             "Мессенджеры"
         ],
         "Description": "Клиент для мессенджера «Max» без слежки.",
-        "Weight": 0.08,
-        "IsDownloaded": false
+        "Weight": 0.08
     }
 }
